@@ -1,0 +1,171 @@
+/* Color Palette: 
+   Deep Purple: #4B0082 
+   Soft Pink: #FFB6C1 
+   Warm Brown: #5D4037 
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdfafb; /* Light blush tint */
+    color: #5D4037; /* Brown text */
+}
+
+/* Header */
+header {
+    background-color: #4B0082; /* Deep Purple */
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #FFB6C1; /* Pink */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    height: 60vh;
+    background-image: linear-gradient(rgba(75, 0, 130, 0.6), rgba(93, 64, 55, 0.6)), 
+                      url('whitedress.avif'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.card-img {
+    width: 100%;      
+    height: 200px;    
+    object-fit: cover; 
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 2px solid #FFB6C1; 
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #FFB6C1; /* Pink */
+    color: #4B0082; /* Purple */
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Services */
+.services {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.services h2 {
+    color: #4B0082;
+    margin-bottom: 30px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-bottom: 5px solid #FFB6C1; /* Pink accent */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #5D4037; /* Brown */
+    margin-bottom: 15px;
+}
+
+.content-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.content-section h2 {
+    color: #4B0082; 
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.about-bg {
+    background-color: #FFB6C1; 
+    color: #4B0082;
+}
+
+.collection-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.collection-item img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border: 5px solid #5D4037;
+    border-radius: 10px;
+}
+
+.collection-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #5D4037;
+}
+
+#contact a {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #4B0082;
+    color: #FFB6C1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
